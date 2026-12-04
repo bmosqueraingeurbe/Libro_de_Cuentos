@@ -11,5 +11,6 @@ Cada participante agregará un nuevo cuento a esta colección.
 CUENTOS
 
 1. Caperucita Roja
+2. Las aventuras de Lucía en el campo
 
 ¡Próximamente tendremos muchas más historias!
