@@ -11,6 +11,7 @@ Cada participante agregará un nuevo cuento a esta colección.
 CUENTOS
 
 1. Caperucita Roja
-2. Los ciclistas del Alto de la Niebla
+2. La vela que faltaba
+3. Los ciclistas del Alto de la Niebla
 
 ¡Próximamente tendremos muchas más historias!
