@@ -11,5 +11,6 @@ Cada participante agregará un nuevo cuento a esta colección.
 CUENTOS
 
 1. Caperucita Roja
+2. La vela que faltaba
 
 ¡Próximamente tendremos muchas más historias!
