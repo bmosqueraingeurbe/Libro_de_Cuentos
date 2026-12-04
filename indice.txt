@@ -11,31 +11,30 @@ Cada participante agregará un nuevo cuento a esta colección.
 CUENTOS
 
 1. Caperucita Roja
-2. La vela que faltaba
-2. La estrella de Navidad
-2. La Corona de Ceniza
-2. El piso que no estaba en los planos
-3. El último penalti de Julián
-2. Tomi y la fiesta de colores
-2. El dragón que tenía miedo
-2. La noche de las calabazas
-2. Zombies y BIM
-2. Dos mundos, un solo fuego
-2. La promesa de la Circunvalar
-2. El valle tras la montaña
 2. Avengers Doomsday: Pasión, Fealdad y Experimento 626
-2. Los Pibes del Potrero
-2. El gato que cuidaba la luna
-2. Los ciclistas del Alto de la Niebla
-2. Un viaje a Marte
-2. Outlander
-2. El niño de Rosario y el balón
-2. Pinocho
-2. Los chismes de Ingeurbe
-2. Las aventuras de Lucía en el campo
-
-2. El farero que coleccionaba silencios
-2. Oscar Carranza y la Navidad robada
-2. Dragon Ball Z: La esperanza de la Tierra
+3. Dos mundos, un solo fuego
+4. Dragon Ball Z: La esperanza de la Tierra
+5. El dragón que tenía miedo
+6. El farero que coleccionaba silencios
+7. El gato que cuidaba la luna
+8. El niño de Rosario y el balón
+9. El piso que no estaba en los planos
+10. El último penalti de Julián
+11. El valle tras la montaña
+12. La Corona de Ceniza
+13. La estrella de Navidad
+14. La noche de las calabazas
+15. La promesa de la Circunvalar
+16. La vela que faltaba
+17. Las aventuras de Lucía en el campo
+18. Los chismes de Ingeurbe
+19. Los ciclistas del Alto de la Niebla
+20. Los Pibes del Potrero
+21. Oscar Carranza y la Navidad robada
+22. Outlander
+23. Pinocho
+24. Tomi y la fiesta de colores
+25. Un viaje a Marte
+26. Zombies y BIM
 
 ¡Próximamente tendremos muchas más historias!
