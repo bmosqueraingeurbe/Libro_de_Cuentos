@@ -1,0 +1,47 @@
+ZOMBIES Y BIM
+
+Había una vez una ciudad llamada Villa Planos, donde los edificios se levantaban tan rápido que nadie recordaba cómo eran por dentro.
+
+En esa ciudad vivía Valentina, una joven coordinadora BIM que pasaba sus días entre modelos 3D, nubes de puntos y reuniones de coordinación.
+
+Una noche de tormenta, mientras revisaba el modelo de un gran hospital, escuchó un ruido extraño en la oficina.
+
+Al asomarse por la ventana, vio algo inquietante: la calle estaba llena de zombies.
+
+Caminaban despacio, con los brazos estirados, tropezando con los postes y murmurando una sola palabra:
+
+—Planooooos... planooooos...
+
+Valentina se dio cuenta de que no eran zombies comunes. Eran antiguos constructores que, años atrás, habían trabajado con planos en papel llenos de errores, versiones contradictorias y cambios que nadie avisó.
+
+Nunca habían podido terminar su obra, y por eso vagaban sin descanso buscando la versión correcta.
+
+Los zombies empezaron a golpear la puerta de la oficina.
+
+Valentina buscó ayuda en su equipo. Don Ernesto, el viejo ingeniero, propuso enfrentarlos con una buena regla de cálculo. Camila, la arquitecta, sugirió usar sus rollos de planos como armas.
+
+Pero Valentina tuvo una idea mejor.
+
+—No vamos a pelear contra ellos —dijo—. Vamos a darles lo que buscan.
+
+Encendió el proyector y abrió el modelo federado del hospital. Allí estaban la arquitectura, la estructura y las instalaciones, todas coordinadas en un solo lugar.
+
+Después ejecutó la detección de interferencias. En la pantalla aparecieron, en rojo, los choques entre tuberías, ductos y vigas.
+
+Los zombies se detuvieron.
+
+Uno de ellos, el más viejo, se acercó a la pantalla y recorrió el modelo con la mirada. Por primera vez en años, vio una sola versión de la verdad.
+
+—Todo... está... en... su... lugar —susurró.
+
+Valentina y su equipo resolvieron los choques uno por uno mientras los zombies miraban en silencio. Cada vez que un conflicto desaparecía, uno de ellos se iba disolviendo en una luz tranquila.
+
+Al amanecer, el último zombie sonrió, le entregó a Valentina un casco amarillo oxidado y desapareció.
+
+La tormenta había pasado. La calle estaba vacía y el hospital, por fin, tenía un modelo sin errores.
+
+Desde aquel día, en la oficina de Valentina hay una regla que nadie rompe: nunca trabajar con planos desactualizados, porque los errores no resueltos pueden volver a perseguirte.
+
+Y colorín colorado, este cuento BIM se ha acabado.
+
+FIN
