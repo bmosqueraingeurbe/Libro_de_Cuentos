@@ -1,0 +1,15 @@
+EL LIBRO DE LOS CUENTOS
+
+ÍNDICE
+
+Bienvenido a nuestro libro colaborativo.
+
+Este libro reúne historias escritas por diferentes autores durante nuestro taller de Git y GitHub.
+
+Cada participante agregará un nuevo cuento a esta colección.
+
+CUENTOS
+
+1. Caperucita Roja
+
+¡Próximamente tendremos muchas más historias!
